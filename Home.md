@@ -1,0 +1,1 @@
+purpose of Studying ASP.net is to know about web and C#, etc.. following on aspnetcore-2.1  DOcs and guides.
